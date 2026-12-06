@@ -1,0 +1,10 @@
+{
+  "name": "indaga",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to your Indaga DNA record and ask about your report.",
+  "mcpServers": {
+    "indaga": {
+      "httpUrl": "https://app.indaga.ai/v1/mcp"
+    }
+  }
+}
