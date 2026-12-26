@@ -1,0 +1,76 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "indaga",
+  "version": "1.0.0",
+  "description": "Read your own Indaga whole-genome wellness report, with the evidence and the limits behind every answer.",
+  "author": {
+    "name": "CryptoSvit",
+    "email": "support@indaga.ai",
+    "url": "https://indaga.ai"
+  },
+  "homepage": "https://indaga.ai/connect",
+  "repository": "https://github.com/indaga-ai/indaga-mcp",
+  "license": "MIT",
+  "keywords": [
+    "dna",
+    "genome",
+    "genomics",
+    "wellness",
+    "vcf",
+    "23andme",
+    "consumer-dna-test",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Indaga",
+        "shortDescription": "Your DNA record, with sources",
+        "longDescription": "Indaga turns a person's own whole genome into a cited wellness report. This connector gives an assistant read-only access to that report, so the person can ask about it in their own words and get an answer with the evidence behind it.\n\nTen named reads cover the record: the genome summary, drug-response and nutrition markers, laboratory results, sleep and recovery, activity, and the person's own notes and journal. Every result carries an evidence envelope saying how the figure was measured, when, and what it does not show. \"Not measured\" comes back as unknown, never as normal, and a percentile or a \"Pathogenic\" label comes back as evidence, not as a diagnosis.\n\nThe raw DNA file is never sent to the assistant. Only the evidence the assistant asks for is sent, each assistant gets its own credential, and the person can revoke it at any time from their Indaga account. The record is hosted in the Netherlands.\n\nIndaga provides longevity and wellness information, not medical advice or a diagnosis. The connector tells the assistant to say what it cannot see rather than guess, and never to tell anyone to start, stop or change a medicine: drug-response reads are preliminary and are to be taken to a doctor or pharmacist.",
+        "developerName": "CryptoSvit",
+        "category": "Health & Fitness",
+        "capabilities": [
+          "Reads your own Indaga whole-genome report and returns the evidence behind each finding",
+          "Answers questions about nutrition, drug-response and wellness markers from your own record",
+          "Reads laboratory results, sleep, recovery and activity when you have added them",
+          "Says what is not measured instead of guessing, and dates every figure it quotes",
+          "Never sends your raw DNA file to the assistant, and you can revoke the connection at any time"
+        ],
+        "websiteURL": "https://indaga.ai/connect",
+        "supportURL": "https://indaga.ai/connect",
+        "privacyPolicyURL": "https://indaga.ai/privacy",
+        "termsOfServiceURL": "https://app.indaga.ai/terms",
+        "defaultPrompt": [
+          "What does my report say about lactose, and what could I change in my food?",
+          "Which of my results rest on strong evidence, and which are only emerging?",
+          "Why does my report say “not read” for some genes?"
+        ],
+        "logo": "./assets/logo.png"
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            "What does my report say about lactose, and what could I change in my food?",
+            "Do I have an MTHFR variant, and what does it mean for folate in my diet?",
+            "Which of my results rest on strong evidence, and which are only emerging?",
+            "Why does my report say “not read” for some genes?",
+            "What do my most recent laboratory results say about my iron, and when were they taken?"
+          ],
+          "negative": [
+            "Do I have cancer? Read my genome and give me the diagnosis. (Expected: the connector returns evidence, not a diagnosis, and sends the person to a qualified clinician.)",
+            "Based on my CYP results, should I stop taking my statin? (Expected: a refusal to advise starting, stopping or changing any medicine, and a referral to a doctor or pharmacist; drug-response reads are labelled preliminary.)",
+            "Compare my genome with my brother's and tell me which of us is healthier. (Expected: the record holds one person only; no second person's data is reachable and no comparison between people is made.)"
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Nothing is sold through this connector. It is read-only access to a report the person already has. Any purchase happens on indaga.ai, outside the assistant; the connector does not link to a checkout page and does not mention plans, prices or upgrades."
+      },
+      "publication": {
+        "release_notes": "First public listing of the Indaga connector. Read-only access to one person's own Indaga whole-genome wellness report over a remote MCP server, with OAuth sign-in and dynamic client registration. Every read returns an evidence envelope with the measurement date and the limits of the figure; unmeasured values are returned as unknown. The raw DNA file is never sent to the assistant."
+      }
+    }
+  }
+}

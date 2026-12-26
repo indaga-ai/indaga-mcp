@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "indaga": {
+      "type": "streamable-http",
+      "url": "https://app.indaga.ai/v1/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.indaga.ai/oauth/authorize",
+            "tokenUrl": "https://app.indaga.ai/api/oauth/token",
+            "registrationUrl": "https://app.indaga.ai/api/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "mcp"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

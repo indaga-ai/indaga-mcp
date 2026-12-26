@@ -9,6 +9,7 @@ Indaga reads your whole genome into a cited, honest wellness report: order our s
 | MCP address | `https://app.indaga.ai/v1/mcp` (Streamable HTTP) |
 | Official MCP Registry | `ai.indaga/indaga` |
 | Start here | https://app.indaga.ai/connect |
+| ChatGPT plugin package | `plugin.json`, `mcp.json` and `skills/` in this repository |
 | About Connect | https://indaga.ai/connect |
 
 ## Connect your assistant
