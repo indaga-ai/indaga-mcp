@@ -41,4 +41,4 @@ Included with the full report for as long as you have it, or €7 a month withou
 
 Indaga AI provides longevity and wellness information, not medical advice or a diagnosis. Its insights are designed to be reviewed with a qualified clinician.
 
-This repository holds this description only; the server is hosted by Indaga AI. Claude and Codex plugins: [indaga-ai/indaga-plugins](https://github.com/indaga-ai/indaga-plugins). More: [MCP connectors for your DNA data](https://indaga.ai/learn/mcp-connector-dna-data) · [Privacy](https://indaga.ai/privacy) · support@indaga.ai
+This repository holds this description only; the server is hosted by Indaga AI. These files are under the [MIT licence](LICENSE), which covers this description and the extension manifest — not the hosted service, not your data, and not the Indaga name. Claude and Codex plugins: [indaga-ai/indaga-plugins](https://github.com/indaga-ai/indaga-plugins). More: [MCP connectors for your DNA data](https://indaga.ai/learn/mcp-connector-dna-data) · [Privacy](https://indaga.ai/privacy) · support@indaga.ai
