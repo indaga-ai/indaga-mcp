@@ -5,8 +5,9 @@ description: How to connect an Indaga DNA record and what the connector can and 
 
 # Getting started with Indaga
 
-Indaga reads one person's own whole genome into a cited wellness report. This connector
-reads that report. It does not hold anyone else's data and cannot reach it.
+This connector gives read-only access to one person's own Indaga record, through ten named
+tools: DNA markers, preliminary drug-response results, and dated lab, sleep, recovery and
+other readings where the record holds them. It cannot reach anyone else's record.
 
 ## First connection
 
@@ -31,6 +32,8 @@ Each read returns an evidence envelope. Use it:
 - Quote a stale value with its date, in the same sentence as the value.
 - A percentile or a "Pathogenic" label is evidence, not a diagnosis.
 - Where a gene was not read, say that it was not read, and why if the envelope says.
+- Some results are withheld on purpose, including findings in hereditary-cancer genes. A
+  missing result is never reassurance.
 
 ## What this connector must not do
 
