@@ -28,15 +28,15 @@
       "interface": {
         "displayName": "Indaga",
         "shortDescription": "Your DNA record, with sources",
-        "longDescription": "Indaga turns a person's own whole genome into a cited wellness report. This connector gives an assistant read-only access to that report, so the person can ask about it in their own words and get an answer with the evidence behind it.\n\nTen named reads cover the record: the genome summary, drug-response and nutrition markers, laboratory results, sleep and recovery, activity, and the person's own notes and journal. Every result carries an evidence envelope saying how the figure was measured, when, and what it does not show. \"Not measured\" comes back as unknown, never as normal, and a percentile or a \"Pathogenic\" label comes back as evidence, not as a diagnosis.\n\nThe raw DNA file is never sent to the assistant. Only the evidence the assistant asks for is sent, each assistant gets its own credential, and the person can revoke it at any time from their Indaga account. The record is hosted in the Netherlands.\n\nIndaga provides longevity and wellness information, not medical advice or a diagnosis. The connector tells the assistant to say what it cannot see rather than guess, and never to tell anyone to start, stop or change a medicine: drug-response reads are preliminary and are to be taken to a doctor or pharmacist.",
+        "longDescription": "Indaga turns a person's own whole genome into a cited wellness report. This connector gives an assistant read-only access to named parts of that record, so the person can ask about it in their own words and get an answer with the evidence behind it.\n\nTen named reads: what the record holds, the genome summary, the genotype at a DNA position, nutrition markers, drug-response markers, stored laboratory results, sleep, recovery, other measurements over time, and what changed since a date. It cannot change, add or delete anything in the record. Every result carries an evidence envelope saying what the figure rests on and what it does not show. \"Not measured\" comes back as unknown, never as normal, and a percentile or a \"Pathogenic\" label is evidence, not a diagnosis.\n\nThe assistant sees what it reads under its provider's terms. Each assistant gets its own credential, which the person can revoke at any time from their Indaga account; what it has already read stays with its provider. The record is hosted in the Netherlands.\n\nIndaga provides longevity and wellness information, not medical advice or a diagnosis. The connector tells the assistant to say what it cannot see rather than guess, and never to tell anyone to start, stop or change a medicine: drug-response reads are preliminary and are to be taken to a doctor or pharmacist.",
         "developerName": "CryptoSvit",
         "category": "Health & Fitness",
         "capabilities": [
-          "Reads your own Indaga whole-genome report and returns the evidence behind each finding",
+          "Reads your own Indaga DNA record and returns the evidence behind each result",
           "Answers questions about nutrition, drug-response and wellness markers from your own record",
-          "Reads laboratory results, sleep, recovery and activity when you have added them",
-          "Says what is not measured instead of guessing, and dates every figure it quotes",
-          "Never sends your raw DNA file to the assistant, and you can revoke the connection at any time"
+          "Reads stored laboratory results, sleep, recovery and other measurements when you have added them",
+          "Says what is not measured instead of guessing",
+          "Read-only: it cannot change your record, and you can revoke the connection at any time"
         ],
         "websiteURL": "https://indaga.ai/connect",
         "supportURL": "https://indaga.ai/connect",
@@ -69,7 +69,7 @@
         "commerce_description": "Nothing is sold through this connector. It is read-only access to a report the person already has. Any purchase happens on indaga.ai, outside the assistant; the connector does not link to a checkout page and does not mention plans, prices or upgrades."
       },
       "publication": {
-        "release_notes": "First public listing of the Indaga connector. Read-only access to one person's own Indaga whole-genome wellness report over a remote MCP server, with OAuth sign-in and dynamic client registration. Every read returns an evidence envelope with the measurement date and the limits of the figure; unmeasured values are returned as unknown. The raw DNA file is never sent to the assistant."
+        "release_notes": "First public listing of the Indaga connector. Read-only access to named parts of one person's own Indaga record over a remote MCP server, with OAuth sign-in and dynamic client registration. Every read returns an evidence envelope with the limits of the figure; unmeasured values are returned as unknown."
       }
     }
   }

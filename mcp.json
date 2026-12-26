@@ -3,7 +3,7 @@
   "mcpServers": {
     "indaga": {
       "type": "streamable-http",
-      "url": "https://app.indaga.ai/v1/mcp",
+      "url": "https://app.indaga.ai/v1/mcp/genome",
       "extensions": {
         "com.openai": {
           "auth": {
@@ -15,7 +15,7 @@
               "mode": "dcr"
             },
             "baseScopes": [
-              "mcp"
+              "genome_read"
             ]
           }
         }

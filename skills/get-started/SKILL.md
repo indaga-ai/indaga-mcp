@@ -39,7 +39,7 @@ Each read returns an evidence envelope. Use it:
 - It must not tell anyone to start, stop or change a medicine. Drug-response reads are
   preliminary; send the person to a doctor or pharmacist first.
 - It must not compare one person with another. The record holds one person.
-- It must not send the raw DNA file anywhere. Only the evidence asked for leaves Indaga.
+- It cannot change, add or delete anything in the record: every read is read-only.
 
 ## When the answer is not there
 
