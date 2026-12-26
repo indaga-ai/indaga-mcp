@@ -9,6 +9,7 @@ Indaga reads your whole genome into a cited, honest wellness report: order our s
 | MCP address | `https://app.indaga.ai/v1/mcp` (Streamable HTTP) |
 | Official MCP Registry | `ai.indaga/indaga` |
 | Start here | https://app.indaga.ai/connect |
+| ChatGPT plugin package | `plugin.json`, `mcp.json` and `skills/` in this repository. It uses the read-only address `https://app.indaga.ai/v1/mcp/genome` |
 | About Connect | https://indaga.ai/connect |
 
 ## Connect your assistant
@@ -40,4 +41,4 @@ Included with the full report for as long as you have it, or €7 a month withou
 
 Indaga AI provides longevity and wellness information, not medical advice or a diagnosis. Its insights are designed to be reviewed with a qualified clinician.
 
-This repository holds this description only; the server is hosted by Indaga AI. These files are under the [MIT licence](LICENSE), which covers this description and the extension manifest — not the hosted service, not your data, and not the Indaga name. Claude and Codex plugins: [indaga-ai/indaga-plugins](https://github.com/indaga-ai/indaga-plugins). More: [MCP connectors for your DNA data](https://indaga.ai/learn/mcp-connector-dna-data) · [Privacy](https://indaga.ai/privacy) · support@indaga.ai
+This repository holds this description, the extension manifest and the ChatGPT plugin package; the server is hosted by Indaga AI. These files are under the [MIT licence](LICENSE), which covers the files in this repository — not the hosted service, not your data, and not the Indaga name. Claude and Codex plugins: [indaga-ai/indaga-plugins](https://github.com/indaga-ai/indaga-plugins). More: [MCP connectors for your DNA data](https://indaga.ai/learn/mcp-connector-dna-data) · [Privacy](https://indaga.ai/privacy) · support@indaga.ai
