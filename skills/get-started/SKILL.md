@@ -42,7 +42,7 @@ Each read returns an evidence envelope. Use it:
 - It must not tell anyone to start, stop or change a medicine. Drug-response reads are
   preliminary; send the person to a doctor or pharmacist first.
 - It must not compare one person with another. The record holds one person.
-- It cannot change, add or delete anything in the record: every read is read-only.
+- It gives the assistant no way to add, edit or delete entries in the record.
 
 ## When the answer is not there
 
